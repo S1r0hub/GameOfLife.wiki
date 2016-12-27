@@ -3,7 +3,7 @@
 ***
 
 ## Contents:
-What is "Game Of Life"?
+- What is "Game Of Life"?
 
 ## **What the program does:**
 
