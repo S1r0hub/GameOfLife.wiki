@@ -2,6 +2,9 @@
 
 ***
 
+## Contents:
+What is "Game Of Life"?
+
 ## **What the program does:**
 Did you ever think about artificial life?
 Maybe you should do now cause the possibilities are amazing!
