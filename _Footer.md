@@ -1,1 +1,1 @@
-[**START PAGE**](https://github.com/S1r0hub/GameOfLife/wiki)
+[**HOME**](https://github.com/S1r0hub/GameOfLife/wiki)
