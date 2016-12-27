@@ -2,8 +2,7 @@
 
 ### Starting the program the first time
 The first time you start the program, you will see 9 squares (which are buttons)
-in the middle of the window. And by the way lots of bubbles in the background which are funny to watch.
-
+in the middle of the window. And by the way lots of bubbles in the background which are funny to watch.<br>
 Well,.. what you can do now is change those rules by clicking them.
 
 ### Colored buttons in the middle of the window and their meaning
