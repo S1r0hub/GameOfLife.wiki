@@ -4,4 +4,4 @@
 
 ## Contents:
 - [What is "Game Of Life"?](https://github.com/S1r0hub/GameOfLife/wiki/Explanation-%22Game-Of-Life%22)
-- [The Simulator](https://github.com/S1r0hub/GameOfLife/wiki/The-%22Simulator%22)
+- [The Simulator](https://github.com/S1r0hub/GameOfLife/wiki/The-Simulator)
