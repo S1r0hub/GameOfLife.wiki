@@ -3,7 +3,7 @@
 ***
 
 ## Contents:
-- What is "Game Of Life"?
+- [What is "Game Of Life"?](https://github.com/S1r0hub/GameOfLife/wiki/Explanation-%22Game-Of-Life%22)
 
 ## **What the program does:**
 
