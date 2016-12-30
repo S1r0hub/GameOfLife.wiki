@@ -16,4 +16,4 @@ Now that you know the basic rules, created by Conway,
 you may ask yourself:<br>"What if I gonna change these rules?".
 
 This question is exactly the one I asked myself and that's why I created this simple
-but really effective simulator (easy to understand but powerfull as ... you know what :smile:).
+but really effective simulator (easy to understand but powerful as ... you know what :smile:).
