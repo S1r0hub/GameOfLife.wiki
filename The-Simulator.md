@@ -19,6 +19,6 @@ Now this feature allows you to e.g. test behaviour of different shapes,<br>
 build own "engines", moving cell constructs and much more! ([Patterns](https://en.wikipedia.org/wiki/Conway's_Game_of_Life))<br>
 **To use a world you build** just activate this option setting the button next to the<br>
 "World Builder"-Button green. A red button tells that this option is currently deactivated.<br>
-And the best thing, export and import of world files is already planned<br>
-and will be available in the future! I will also add more tools to make work easier.<br>
+Version 4.0 implemented a simple UI for the world builder and allows you to<br>
+save and load worlds! I will also add more tools to make work easier soon.<br>
 So stay up to date and watch for the changelog 😃.
