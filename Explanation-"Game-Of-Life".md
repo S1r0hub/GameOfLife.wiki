@@ -12,7 +12,7 @@ A cell can either be dead or alive and can be born, or if it is alive, die.
 - A cell will die by overpopulation if it has got more than 3 neighbors (4 - 8).
 - Nothing will happen to the cell if there are exactly 2 neighbors.
 
-Now that you know the basic rules created by conway,
+Now that you know the basic rules, created by Conway,
 you may ask yourself: "What if I gonna change these rules?".
 
 This question is exactly the one I asked myself and that's why i created this simple
