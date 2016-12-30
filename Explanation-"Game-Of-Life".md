@@ -15,5 +15,5 @@ A cell can either be dead or alive and can be born, or if it is alive, die.
 Now that you know the basic rules, created by Conway,
 you may ask yourself:<br>"What if I gonna change these rules?".
 
-This question is exactly the one I asked myself and that's why i created this simple
+This question is exactly the one I asked myself and that's why I created this simple
 but really effective simulator (easy to understand but powerfull as ... you know what :smile:).
